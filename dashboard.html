@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <style>
+        .sidebar{
+            grid-column:1;
+            grid-row:auto;
+        }
+
+        .sidebar nav{
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+       .sidebar a{
+           color:white;
+           text-decoration: none;
+       }
+
+       .header{
+           background-color: whitesmoke;
+           padding: 20px 30px;
+
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+       }
+
+       .main{
+           padding: 20px;
+       }
+
+       .cards{
+           display:grid;
+           grid-template-columns:repeat(4,1fr);
+           gap:20px;
+       }
+
+       card{
+           background-color: white;
+           padding: 25px;
+           border-radius: 10px;
+           box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+       }
+
+        .card h3 {
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            color: #243b55;
+        }
+
+        /* Activities */
+        .activity {
+            background-color: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 10px;
+        }
+
+        .activity h2 {
+            margin-bottom: 20px;
+        }
+
+        .activity p {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto 1fr auto;
+            }
+
+            .sidebar {
+                grid-column: 1;
+                grid-row: auto;
+            }
+
+            .sidebar nav {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2>MyAdmin</h2>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#">Users</a>
+            <a href="#">Products</a>
+            <a href="#">Orders</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+    <header class="header">
+        <h2>Dashboard</h2>
+        <p>Welcome Back,Admin!</p>
+    </header>
+    <main class="main">
+        <div class="cards">
+        <div class="card">
+            <h3>Total Users</h3>
+            <h2>1,250</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Sales</h3>
+            <h2>35000</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Products</h3>
+            <h2>5,000</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Orders</h3>
+            <h2>25,000</h2>
+        </div>
+
+        <section class="activity">
+            <h2>Recent Activities</h2>
+            <p>New user registered</p>
+            <p>New order received</p>
+            <p>Product updated</p>
+            <p>Payment completed</p>
+        </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 MyAdmin Dashboard</p>
+    </footer>
+
+</div>
+
+
+</body>
+</html>
