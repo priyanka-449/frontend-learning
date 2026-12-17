@@ -25,9 +25,7 @@ header {
 }
 
 /* Navigation Styling */
-
-
-.navbar{
+.navbar {
     background-color: #243b55;
     color: #fff;
     padding: 20px 40px;
@@ -36,7 +34,7 @@ header {
     align-items: center;
 }
 
-.navbar ul{
+.navbar ul {
     display: flex;
     list-style: none;
     gap: 30px;
@@ -53,14 +51,33 @@ nav a:hover {
     color: #f4c542;
 }
 
+/* Courses Section */
+#courses {
+    background: white;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Courses Heading */
+#courses h2 {
+    text-align: center;
+    color: #243b55;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Card Container */
 .card-container {
     display: flex;
-   justify-content: center;
+    justify-content: center;
     align-items: stretch;
     flex-wrap: wrap;
-    padding: 50px 20px;
-
+    gap: 20px;
+    padding: 20px;
 }
+
+/* Card Styling */
 .card {
     background-color: #fff;
     width: 280px;
@@ -69,149 +86,108 @@ nav a:hover {
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     text-align: center;
+    transition: 0.3s;
+}
 
+.card:hover {
+    transform: translateY(-5px);
+}
 
-    .card h2 {
-        color: #243b55;
-        margin-bottom: 15px;
-    }
+/* Card Heading */
+.card h2,
+.card h3 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
 
-    card p {
-        margin-bottom: 20px;
-        line-height: 1.5;
-    }
+/* Card Paragraph */
+.card p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
 
-    .card button {
-        background-color: #243b55;
-        color: white;
-        border: none;
-        padding: 10px 20px;
-        border-radius: 15px;
-        cursor: pointer;
-    }
-    .card button:hover {
-        background-color: #365777;
-    }
+/* Card Button */
+.card button {
+    background-color: #243b55;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+}
 
+.card button:hover {
+    background-color: #365777;
+}
 
-    /* Section Styling */
+/* General Section Styling */
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
 
-    section {
-        background: white;
-        padding: 30px;
-        margin-bottom: 20px;
-        border-radius: 10px;
-    }
+/* Contact Section */
+.contact {
+    text-align: center;
+}
 
-    .contact {
-        text-align: center;
-    }
+/* General Heading Styling */
+h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
 
-    /* Heading Styling */
+/* Form Styling */
+form {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
 
-    h2 {
-        color: #243b55;
-        margin-bottom: 15px;
-    }
+/* Label Styling */
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
 
-    /* Form Styling */
+/* Input Styling */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
 
-    form {
-        background: white;
-        padding: 30px;
-        width: 400px;
-        display: flex;
-        flex-direction: column;
-        margin: 30px auto;
-        border-radius: 10px;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    }
+/* Input Focus */
+input:focus {
+    outline: none;
+    border-color: #243b55;
+}
 
-    /* Label Styling */
+/* Button Styling */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #243b55;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
 
-    label {
-        display: block;
-        margin-bottom: 10px;
-        font-weight: bold;
-    }
-
-    /* Input Styling */
-
-    input {
-        width: 100%;
-        padding: 10px;
-        margin-bottom: 20px;
-        border-radius: 5px;
-        border: 1px solid #ccc;
-    }
-
-    /* Input Focus */
-
-    input:focus {
-        outline: none;
-        border-color: #243b55;
-    }
-
-    /* Button Styling */
-
-    button {
-        width: 100%;
-        padding: 12px;
-        background-color: #243b55;
-        color: white;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
-        font-size: 16px;
-    }
-
-    /* Button Hover */
-
-    button:hover {
-        background-color: #365777;
-    }
-
-
-
-
-    /* Responsive Design */
-    @media (max-width: 500px) {
-        header {
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .navbar{
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .navbar ul{
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        nav a {
-            margin-left: 0;
-        }
-        .card-container {
-            flex-direction: row;
-            align-items: center;
-        }
-
-        form {
-            width: 90%;
-        }
-    }
-
+/* Button Hover */
+button:hover {
+    background-color: #365777;
 }
 
 /* Footer Styling */
@@ -220,11 +196,9 @@ nav a:hover {
     color: white;
     width: 100%;
     padding: 20px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     text-align: center;
 }
 
@@ -233,3 +207,212 @@ nav a:hover {
     color: white;
 }
 
+/* Responsive Design */
+@media (max-width: 500px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    form {
+        width: 90%;
+    }
+}
+.logo {
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-btn,
+.main-btn {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: clamp(30px, 5vw, 55px);
+    margin-bottom: 20px;
+    color: #243b55;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Services */
+.services {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    margin-bottom: 30px;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #243b55;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-btn {
+        padding: 10px 12px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+        gap: 20px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .service-container {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 45%;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 5%;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
